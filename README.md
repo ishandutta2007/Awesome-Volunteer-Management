@@ -67,6 +67,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 | **[aerogear/OpenVolunteerPlatform](https://github.com/aerogear/OpenVolunteerPlatform)** | Platform starter for building volunteer systems for local governments and charities. | [![Stars](https://img.shields.io/github/stars/aerogear/OpenVolunteerPlatform?style=social&color=white)](https://github.com/aerogear/OpenVolunteerPlatform/stargazers) |
 | **[FederationOfTech/Coalesce](https://github.com/FederationOfTech/Coalesce)** | Volunteer management platform focusing on event registration and check-in. | [![Stars](https://img.shields.io/github/stars/FederationOfTech/Coalesce?style=social&color=white)](https://github.com/FederationOfTech/Coalesce/stargazers) |
 | **[CloudstreamData/Enlist](https://github.com/CloudstreamData/Enlist)** | Open-source app to help nonprofits organize volunteers and track hours. | [![Stars](https://img.shields.io/github/stars/CloudstreamData/Enlist?style=social&color=white)](https://github.com/CloudstreamData/Enlist/stargazers) |
+| **[aspenolmsted/CRMScheduler](https://github.com/aspenolmsted/CRMScheduler)** | Open-source SuiteCRM extensions to help nonprofits and Cultural Arts organizations to manage volunteers and other event resources. | [![Stars](https://img.shields.io/github/stars/aspenolmsted/CRMScheduler?style=social&color=white)](https://github.com/aspenolmsted/CRMScheduler/stargazers) |
 
 ### 🧩 Additional Strong Open-Source Options
 
