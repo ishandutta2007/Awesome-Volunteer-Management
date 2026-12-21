@@ -54,6 +54,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 | **[Track It Forward](https://www.trackitforward.com/)** | Simple, affordable hour tracking and volunteer logging solution with free tiers for small programs. | Private / Unknown | Starts at $13.25/month | Free forever plan (Up to 25 user accounts, limited features) |
 | **[VolunteerLocal](https://www.volunteerlocal.com/)** | Event-focused volunteer management with registration, shift scheduling, and on-site tools. | Private / Unknown | Starts at $600/year | 14-day free trial (Full functionality) |
 | **[Volgistics](https://www.volgistics.com/)** | Established, customizable volunteer management system used by many government agencies, libraries, museums, and nonprofits. | Private / Unknown | Starts at $9/month | 30-day free trial (20 logins/month limit on optional modules) |
+| **[Certificate Maker](https://z-ax.com/certificatemaker/)** (mobile app, Android and iOS) | Mobile app to design and print award, volunteer and recognition certificates as PDF, with your logo and a drawn or imported signature. Closed source. Disclosure: I develop this app. | Private / Unknown | Free to use, Pro upgrade (one-time or subscription, see store) | Free version, Pro removes watermark and ads |
 
 ---
 
